@@ -1,3 +1,5 @@
 Greetings!
 
-Fábio here, with a background in accounting and currently pursuing a degree in data science. Passionate about statistics, philosophy, music, and technology, the focus includes programming with Python, R, and Power BI, alongside caring for cats. As a radio amateur (PY6FX / PY1XR).
+Hi! Fabio here. Accountant and compliance officer. I'm finishing a degree in data science, developing a compliance system for use in S5 companies in the Brazilian financial system, developed in Kotlin and Java.
+
+My interests, besides accounting and programming, are: radio frequency engineering, philosophy, amateur radio, economics, and sociology.
