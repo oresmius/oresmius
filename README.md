@@ -1,5 +1,7 @@
-Greetings!
+# Hi, I'm Fábio 👋
 
-Hi! Fabio here. Accountant and compliance officer. I'm finishing a degree in data science, developing a compliance system for use in S5 companies in the Brazilian financial system, developed in Kotlin and Java.
+I'm an accountant, compliance officer, and Data Science graduate based in Brazil.
 
-My interests, besides accounting and programming, are: radio frequency engineering, philosophy, amateur radio, economics, and sociology.
+I'm developing a compliance system for S5 institutions in the Brazilian financial system, using **Kotlin and Java**. The project brings together my professional experience in accounting and compliance with software development.
+
+My interests also include **radio-frequency engineering, amateur radio, philosophy, economics, and sociology**.
